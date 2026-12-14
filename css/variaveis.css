@@ -45,7 +45,7 @@ html.bytleas {
     --cor-hover2: #f2f2f2;
     --imagem-fundo-secao2: url('../imagens/main/fundo_bytleas.png');
 }
-
+/*
 html.lego {
     --cor-projeto: #187540;
     --cor-hover: #187540;
@@ -54,7 +54,7 @@ html.lego {
     --cor-hover2: #35fd8c;
     --imagem-fundo-secao2: url('../imagens/main/fundo_lego.png');
 }
-
+*/
 html.momentos {
     --cor-projeto: #9b65a0;
     --cor-hover: #650470;

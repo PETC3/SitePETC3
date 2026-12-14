@@ -42,7 +42,7 @@
         paragrafo4: "Apesar dos desafios, como a dependência de locais específicos para as atividades, o AlongaPET já realizou quatro encontros até novembro de 2024, com foco em futsal e handebol. O projeto continua a se expandir, visando alcançar um público maior e reforçar a importância da atividade física na vida acadêmica. Conheça mais sobre as atividades e a programação do AlongaPET!"
     },
 
-/* ================================================================================== */
+/* =====================================
 
     bytleas: {
         titulo: "The Bytleas",
@@ -54,8 +54,8 @@
         paragrafo3: "O projeto é destinado aos alunos dos cursos de Engenharia de Automação, Engenharia de Computação e Sistemas de Informação que sentem a necessidade de reforçar seu conhecimento na disciplina ou que desejam melhorar seu desempenho acadêmico, mas também estão motivados a participar de um ambiente colaborativo. Não há um pré-requisito formal, exceto o interesse genuíno em aprender e em contribuir com o grupo.",
         paragrafo4: "A duração do projeto será anual, com uma série de encontros e atividades ao longo de 12 meses. O desempenho do projeto será avaliado com base nas médias de notas dos alunos das turmas que participarem do projeto, comparando os resultados das turmas anteriores e posteriores à implementação do The Bytleas. Além disso, será realizada uma avaliação contínua da satisfação e do engajamento dos participantes, por meio de feedbacks regulares. Os principais resultados esperados são o aumento do desempenho acadêmico, a diminuição das taxas de reprovação na disciplina e o fortalecimento do interesse pela área de algoritmos e programação."
     },
-
-/* ================================================================================== */
+============================================= */
+/* ========================================
 
     lego: {
         titulo: "Scratch",
@@ -66,6 +66,19 @@
         paragrafo2: "Através de encontros presenciais semanais, os estudantes aprendem os conceitos básicos de lógica por meio de fluxogramas e dão seus primeiros passos em programação com o Scratch.",
         paragrafo3: "O objetivo é oferecer uma introdução prática e interativa, preparando os jovens para o mundo da tecnologia e incentivando o desenvolvimento de habilidades essenciais para o século XXI.",
         paragrafo4: "O Scratch nas Escolas é um projeto derivado do LEGO nas Escolas, um dos projetos mais antigos do PET C3, ainda em atividade."
+    },
+========================================== */
+
+/* ================================ NOVA DESCRIÇÃO PARA O THE BYTLEAS================================================== */
+    bytleas: {
+        titulo: "The Bytleas",
+        descricao: "Ensinar lógica e pensamento computacional para jovens pode ser divertido! O The Bytleas leva o universo da programação e da lógica para alunos de escolas públicas em Rio Grande, criando bases sólidas para o futuro acadêmico e profissional. Saiba mais sobre essa iniciativa inspiradora!",
+        imagemURL: "imagens/main/bytleas.png",
+        classe: "bytleas",
+        paragrafo1: "O projeto The Bytleas é uma iniciativa voltada para despertar o raciocínio lógico e o pensamento computacional em alunos do ensino médio de escolas públicas no município de Rio Grande.",
+        paragrafo2: "Através de encontros presenciais semanais, os estudantes aprendem os conceitos básicos de lógica por meio de fluxogramas e dão seus primeiros passos em programação com o Scratch.",
+        paragrafo3: "O objetivo é oferecer uma introdução prática e interativa, preparando os jovens para o mundo da tecnologia e incentivando o desenvolvimento de habilidades essenciais para o século XXI.",
+        paragrafo4: "O The Bytleas é um projeto derivado do Scratch nas Escolas, um dos projetos mais antigos do PET C3, ainda em atividade."
     },
 
 /* ================================================================================== */
